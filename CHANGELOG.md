@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0.30] - 2026-12-24
+
+### Changed
+
+- Upgraded all projects and CI/CD pipelines to .NET 11 (#466)
+
 ## [1.3.12.29] - 2026-10-16
 
 ## [1.3.11.28] - 2026-09-28
@@ -117,7 +123,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.1.0.1] - 2024-03-22
 
-[unreleased]: https://github.com/Afterlife-Guide/SemVer.Action/compare/1.3.12.29...HEAD
+[unreleased]: https://github.com/Afterlife-Guide/SemVer.Action/compare/1.4.0.30...HEAD
+[1.4.0.30]: https://github.com/Afterlife-Guide/SemVer.Action/compare/1.3.12.29...1.4.0.30
 [1.3.12.29]: https://github.com/Afterlife-Guide/SemVer.Action/compare/1.3.11.28...1.3.12.29
 [1.3.11.28]: https://github.com/Afterlife-Guide/SemVer.Action/compare/1.3.10.26...1.3.11.28
 [1.3.10.26]: https://github.com/Afterlife-Guide/SemVer.Action/compare/1.3.9.25...1.3.10.26
